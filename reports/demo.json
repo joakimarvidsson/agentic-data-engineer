@@ -1,0 +1,276 @@
+{
+  "provider": "rules",
+  "scope": "synthetic public checks only",
+  "trials": [
+    {
+      "task": "cents",
+      "mode": "direct",
+      "status": "review required",
+      "baseline_pass": false,
+      "category": "truncation",
+      "reason": "Truncating a binary fraction can lose one cent.",
+      "checks": [
+        {
+          "passed": true,
+          "seconds": 12.514,
+          "attempt": 1
+        }
+      ]
+    },
+    {
+      "task": "cents",
+      "mode": "diagnostic",
+      "status": "review required",
+      "baseline_pass": false,
+      "category": "truncation",
+      "reason": "Truncating a binary fraction can lose one cent.",
+      "checks": [
+        {
+          "passed": true,
+          "seconds": 12.189,
+          "attempt": 1
+        }
+      ]
+    },
+    {
+      "task": "cents",
+      "mode": "retry",
+      "status": "review required",
+      "baseline_pass": false,
+      "category": "truncation",
+      "reason": "Truncating a binary fraction can lose one cent.",
+      "checks": [
+        {
+          "passed": true,
+          "seconds": 12.644,
+          "attempt": 1
+        }
+      ]
+    },
+    {
+      "task": "cutoff",
+      "mode": "direct",
+      "status": "review required",
+      "baseline_pass": false,
+      "category": "temporal leakage",
+      "reason": "The prediction boundary excludes simultaneous observations.",
+      "checks": [
+        {
+          "passed": true,
+          "seconds": 4.249,
+          "attempt": 1
+        }
+      ]
+    },
+    {
+      "task": "cutoff",
+      "mode": "diagnostic",
+      "status": "review required",
+      "baseline_pass": false,
+      "category": "temporal leakage",
+      "reason": "The prediction boundary excludes simultaneous observations.",
+      "checks": [
+        {
+          "passed": true,
+          "seconds": 4.362,
+          "attempt": 1
+        }
+      ]
+    },
+    {
+      "task": "cutoff",
+      "mode": "retry",
+      "status": "review required",
+      "baseline_pass": false,
+      "category": "temporal leakage",
+      "reason": "The prediction boundary excludes simultaneous observations.",
+      "checks": [
+        {
+          "passed": true,
+          "seconds": 4.255,
+          "attempt": 1
+        }
+      ]
+    },
+    {
+      "task": "duplicates",
+      "mode": "direct",
+      "status": "review required",
+      "baseline_pass": false,
+      "category": "duplicate keys",
+      "reason": "The input may repeat identifiers.",
+      "checks": [
+        {
+          "passed": true,
+          "seconds": 10.193,
+          "attempt": 1
+        }
+      ]
+    },
+    {
+      "task": "duplicates",
+      "mode": "diagnostic",
+      "status": "review required",
+      "baseline_pass": false,
+      "category": "duplicate keys",
+      "reason": "The input may repeat identifiers.",
+      "checks": [
+        {
+          "passed": true,
+          "seconds": 10.096,
+          "attempt": 1
+        }
+      ]
+    },
+    {
+      "task": "duplicates",
+      "mode": "retry",
+      "status": "review required",
+      "baseline_pass": false,
+      "category": "duplicate keys",
+      "reason": "The input may repeat identifiers.",
+      "checks": [
+        {
+          "passed": true,
+          "seconds": 10.17,
+          "attempt": 1
+        }
+      ]
+    },
+    {
+      "task": "nulls",
+      "mode": "direct",
+      "status": "review required",
+      "baseline_pass": false,
+      "category": "silent null loss",
+      "reason": "A zero passes a null check but fails a truth test.",
+      "checks": [
+        {
+          "passed": true,
+          "seconds": 4.303,
+          "attempt": 1
+        }
+      ]
+    },
+    {
+      "task": "nulls",
+      "mode": "diagnostic",
+      "status": "review required",
+      "baseline_pass": false,
+      "category": "silent null loss",
+      "reason": "A zero passes a null check but fails a truth test.",
+      "checks": [
+        {
+          "passed": true,
+          "seconds": 4.332,
+          "attempt": 1
+        }
+      ]
+    },
+    {
+      "task": "nulls",
+      "mode": "retry",
+      "status": "review required",
+      "baseline_pass": false,
+      "category": "silent null loss",
+      "reason": "A zero passes a null check but fails a truth test.",
+      "checks": [
+        {
+          "passed": true,
+          "seconds": 4.388,
+          "attempt": 1
+        }
+      ]
+    },
+    {
+      "task": "order",
+      "mode": "direct",
+      "status": "review required",
+      "baseline_pass": false,
+      "category": "stale revision",
+      "reason": "Arrival order differs from version order.",
+      "checks": [
+        {
+          "passed": true,
+          "seconds": 14.274,
+          "attempt": 1
+        }
+      ]
+    },
+    {
+      "task": "order",
+      "mode": "diagnostic",
+      "status": "review required",
+      "baseline_pass": false,
+      "category": "stale revision",
+      "reason": "Arrival order differs from version order.",
+      "checks": [
+        {
+          "passed": true,
+          "seconds": 14.199,
+          "attempt": 1
+        }
+      ]
+    },
+    {
+      "task": "order",
+      "mode": "retry",
+      "status": "review required",
+      "baseline_pass": false,
+      "category": "stale revision",
+      "reason": "Arrival order differs from version order.",
+      "checks": [
+        {
+          "passed": true,
+          "seconds": 14.609,
+          "attempt": 1
+        }
+      ]
+    },
+    {
+      "task": "partitions",
+      "mode": "direct",
+      "status": "review required",
+      "baseline_pass": false,
+      "category": "partition gap",
+      "reason": "The final expected partition is inclusive.",
+      "checks": [
+        {
+          "passed": true,
+          "seconds": 1.867,
+          "attempt": 1
+        }
+      ]
+    },
+    {
+      "task": "partitions",
+      "mode": "diagnostic",
+      "status": "review required",
+      "baseline_pass": false,
+      "category": "partition gap",
+      "reason": "The final expected partition is inclusive.",
+      "checks": [
+        {
+          "passed": true,
+          "seconds": 1.851,
+          "attempt": 1
+        }
+      ]
+    },
+    {
+      "task": "partitions",
+      "mode": "retry",
+      "status": "review required",
+      "baseline_pass": false,
+      "category": "partition gap",
+      "reason": "The final expected partition is inclusive.",
+      "checks": [
+        {
+          "passed": true,
+          "seconds": 1.772,
+          "attempt": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+name: Checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.12','3.14']
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - uses: astral-sh/setup-uv@v7
+      - run: uv sync --locked --python ${{ matrix.python }}
+      - run: |
+          uv run --frozen pytest
+          uv run --frozen ruff check .
+          uv run --frozen ruff format --check .
+          uv run --frozen mypy src tests measure.py
+      - if: matrix.python == '3.14' && github.event_name == 'push'
+        run: |
+          docker build -t pipelinebench:0.3 .
+          uv run --frozen ade doctor
+          uv run --frozen ade repair --workspace examples/duplicates
+          uv run --frozen ade repair --workspace examples/nulls --provider replay --replay examples/nulls/recording.json

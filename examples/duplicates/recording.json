@@ -1,0 +1,4 @@
+{
+  "source_sha256": "ae0ada6209415c0e1f4ae714dc1e924b635b627b16d94d119216be1d0a86903f",
+  "candidate": "def transform(rows):\n    return sorted(set(rows))\n"
+}

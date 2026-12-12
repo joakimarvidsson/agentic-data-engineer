@@ -1,0 +1,4 @@
+{
+  "source_sha256": "eac3895813355f9215194cf41dc6e90788d722099077878be802aca68c4fbb84",
+  "candidate": "def transform(rows, cutoff):\n    return [row for row in rows if row[0] < cutoff]\n"
+}

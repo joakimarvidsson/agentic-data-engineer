@@ -1,0 +1,4 @@
+{
+  "source_sha256": "baec36fd2988da017ad0c804f21eae813a906ee97ac31c91312dc5da9d6e03c0",
+  "candidate": "def transform(rows):\n    return [value for value in rows if value is not None]\n"
+}

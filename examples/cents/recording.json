@@ -1,0 +1,4 @@
+{
+  "source_sha256": "573e95fd646249785dea63720eb22eb9c3ecfabada70f13d2b7fb878a2a957eb",
+  "candidate": "def transform(amount):\n    return int(round(amount * 100))\n"
+}

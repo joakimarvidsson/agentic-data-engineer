@@ -1,0 +1,15 @@
+.venv/
+*.egg-info
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.lab/
+.terraform/
+*.tfstate*
+*.tfvars
+*.tfplan
+*.log
+*.csv
+*.parquet
+.ade/

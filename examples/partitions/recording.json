@@ -1,0 +1,4 @@
+{
+  "source_sha256": "0d39cedb818b30d10fa5a4295b425187bade4e106a55af134099353329064de4",
+  "candidate": "def transform(start, end):\n    return list(range(start, end + 1))\n"
+}

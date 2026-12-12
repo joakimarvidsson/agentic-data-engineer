@@ -1,0 +1,4 @@
+{
+  "source_sha256": "1c80d534f88f4cf5792397130b93cf5fb3d0c7b1df22a010c0327c3110f3f7d3",
+  "candidate": "def transform(rows):\n    return max(rows, key=lambda row: row[0])\n"
+}
