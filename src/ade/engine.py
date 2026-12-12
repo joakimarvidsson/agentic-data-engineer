@@ -8,6 +8,7 @@ import re
 import subprocess
 import time
 import uuid
+from collections.abc import Iterator
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from typing import Any
@@ -86,6 +87,7 @@ def snapshot(root: Path) -> Workspace:
     root = root.resolve(strict=True)
     files: Workspace = {}
     size = 0
+    paths: Iterator[Path]
     for relative in ("problem.md", SOURCE, "tests", "seed_data"):
         path = root / relative
         if path.resolve() != path:
