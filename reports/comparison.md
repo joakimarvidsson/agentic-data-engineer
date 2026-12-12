@@ -18,7 +18,7 @@ Follow the [quickstart](../README.md) and run `uv run python measure.py`. The re
 
 ## Next evaluation
 
-Keep the twelve [reserved tasks](../src/ade/engine.py) outside development. Freeze the agent, generate proposals from public files under matched provider budgets, then evaluate submissions separately on the independent pack. Compare paired first and eventual pass rates with failures retained. No live or independent matched result is claimed in this preview.
+Keep the twelve [reserved tasks](../src/ade/engine.py) outside development. Freeze the agent, generate proposals from public files under matched provider budgets, then evaluate submissions separately on the independent pack. Compare paired first and eventual pass rates with failures retained. The [native session study](handoff.md) follows this design using an external proposal exchange. The optional Claude runner below is a separate protocol.
 
 ### Maintainer protocol for the reserved sample
 

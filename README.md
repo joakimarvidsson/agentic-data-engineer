@@ -4,7 +4,7 @@
 
 **Can a repair preserve the rows a filter accidentally dropped?** This Python CLI takes a public failure example, diagnoses a candidate cause and tests a replacement in a disposable container. It leaves a patch for a human reviewer. The original workspace stays unchanged.
 
-[Matched offline demonstration](reports/comparison.md) · [18 trial records](reports/demo.json) · [Six synthetic examples](examples) · [PipelineBench](https://github.com/joakimarvidsson/pipelinebench)
+[Three-workflow comparison](reports/handoff.md) · [Matched offline demonstration](reports/comparison.md) · [18 trial records](reports/demo.json) · [Six synthetic examples](examples) · [PipelineBench](https://github.com/joakimarvidsson/pipelinebench)
 
 ## Try a repair
 
@@ -78,4 +78,4 @@ Validation drops Linux capabilities and uses a non-root user, a read-only filesy
 
 Exit 0 indicates successful command execution or a reviewable patch. Exit 1 means failing checks or an unresolved repair. Exit 2 indicates invalid arguments or a setup failure. No deployment, merge, remote write or automated pull request is performed.
 
-MIT · Preview release. The live provider and private matched comparisons remain unverified.
+MIT · The optional Claude CLI provider has not been verified end to end. The independent study used native Codex sessions through the offline exchange.

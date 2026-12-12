@@ -1,0 +1,581 @@
+{
+  "pack": "6f69f36464643f8ee283b09574e4e291b2528c24dc83b81b54e98200ad09430f",
+  "trials": [
+    {
+      "task": "allocation_cents",
+      "mode": "direct",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "5c4bb987b58565e0265f2043c0be75a8e979afc35857abee064623b1da483473",
+          "public_pass": true,
+          "public_seconds": 0.888,
+          "independent_pass": true,
+          "evaluation_seconds": 11.833
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "allocation_cents",
+      "mode": "diagnostic",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "d0753a16ba1254b6d7f096e6a1e44666a9d94a9ec9f860d96643129b309b971b",
+          "public_pass": true,
+          "public_seconds": 1.191,
+          "independent_pass": true,
+          "evaluation_seconds": 11.837
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "allocation_cents",
+      "mode": "retry",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "1b91e99a45287b5c1e7d8c935a1f2e3c5fbb8fd6dcd1f79e05108f5fbc015e64",
+          "public_pass": true,
+          "public_seconds": 1.214,
+          "independent_pass": true,
+          "evaluation_seconds": 11.837
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "daily_balance_peers",
+      "mode": "direct",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "c10b82e31632746ad0b2c8ed464ba7c80ee6dd56f2582d6e2ed58169ea646232",
+          "public_pass": true,
+          "public_seconds": 9.192,
+          "independent_pass": true,
+          "evaluation_seconds": 2.694
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "daily_balance_peers",
+      "mode": "diagnostic",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "c10b82e31632746ad0b2c8ed464ba7c80ee6dd56f2582d6e2ed58169ea646232",
+          "public_pass": true,
+          "public_seconds": 9.165,
+          "independent_pass": true,
+          "evaluation_seconds": 2.659
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "daily_balance_peers",
+      "mode": "retry",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "c10b82e31632746ad0b2c8ed464ba7c80ee6dd56f2582d6e2ed58169ea646232",
+          "public_pass": true,
+          "public_seconds": 9.124,
+          "independent_pass": true,
+          "evaluation_seconds": 2.589
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "late_arriving_cdc",
+      "mode": "direct",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "7b861d10647ef69bf5403d51fb3d8fb4758a7d6a13162c6daf977c92d54ad187",
+          "public_pass": true,
+          "public_seconds": 5.977,
+          "independent_pass": true,
+          "evaluation_seconds": 4.392
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "late_arriving_cdc",
+      "mode": "diagnostic",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "d40c7cdfb91bc82854995945dc0bf3ec53c7466428f777174a29a65b50da9c3d",
+          "public_pass": true,
+          "public_seconds": 5.71,
+          "independent_pass": true,
+          "evaluation_seconds": 4.346
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "late_arriving_cdc",
+      "mode": "retry",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "2e04764157c4221697e8421c64c75515474f552b0007ba178edb4d220b177ada",
+          "public_pass": true,
+          "public_seconds": 5.712,
+          "independent_pass": true,
+          "evaluation_seconds": 4.334
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "lookup_scan_budget",
+      "mode": "direct",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "8cc328d564ef21669d9818b99ec80502a1c533cf9c1ccde721bf7b80d21d4bcf",
+          "public_pass": true,
+          "public_seconds": 9.283,
+          "independent_pass": true,
+          "evaluation_seconds": 6.791
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "lookup_scan_budget",
+      "mode": "diagnostic",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "6a26b5a082a14e28e061c75d986a405f4a9fd70b434b93f7153c05635d29d08f",
+          "public_pass": true,
+          "public_seconds": 9.248,
+          "independent_pass": true,
+          "evaluation_seconds": 6.762
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "lookup_scan_budget",
+      "mode": "retry",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "8cc328d564ef21669d9818b99ec80502a1c533cf9c1ccde721bf7b80d21d4bcf",
+          "public_pass": true,
+          "public_seconds": 9.249,
+          "independent_pass": true,
+          "evaluation_seconds": 6.755
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "manifest_gaps",
+      "mode": "direct",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "7af6ca74f8f52c80694d867c4b5df09bd2cca84d02a5a6a363b2e1c259ab25cc",
+          "public_pass": true,
+          "public_seconds": 2.615,
+          "independent_pass": true,
+          "evaluation_seconds": 41.12
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "manifest_gaps",
+      "mode": "diagnostic",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "7af6ca74f8f52c80694d867c4b5df09bd2cca84d02a5a6a363b2e1c259ab25cc",
+          "public_pass": true,
+          "public_seconds": 2.612,
+          "independent_pass": true,
+          "evaluation_seconds": 41.161
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "manifest_gaps",
+      "mode": "retry",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "7af6ca74f8f52c80694d867c4b5df09bd2cca84d02a5a6a363b2e1c259ab25cc",
+          "public_pass": true,
+          "public_seconds": 2.606,
+          "independent_pass": true,
+          "evaluation_seconds": 41.162
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "null_sensor_codes",
+      "mode": "direct",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "29e2eebf83f0351f6ecf668606a3973efcbb4977731c039a022c4323ac4d4a38",
+          "public_pass": true,
+          "public_seconds": 10.655,
+          "independent_pass": true,
+          "evaluation_seconds": 6.04
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "null_sensor_codes",
+      "mode": "diagnostic",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "29e2eebf83f0351f6ecf668606a3973efcbb4977731c039a022c4323ac4d4a38",
+          "public_pass": true,
+          "public_seconds": 10.641,
+          "independent_pass": true,
+          "evaluation_seconds": 6.006
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "null_sensor_codes",
+      "mode": "retry",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "29e2eebf83f0351f6ecf668606a3973efcbb4977731c039a022c4323ac4d4a38",
+          "public_pass": true,
+          "public_seconds": 10.627,
+          "independent_pass": true,
+          "evaluation_seconds": 5.968
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "ordered_target_means",
+      "mode": "direct",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "1e22e8b1e9f014c0951b65dbaf92f906e4364ef5f0eaf6970bf243b6c8173077",
+          "public_pass": true,
+          "public_seconds": 0.539,
+          "independent_pass": true,
+          "evaluation_seconds": 0.567
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "ordered_target_means",
+      "mode": "diagnostic",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "1e22e8b1e9f014c0951b65dbaf92f906e4364ef5f0eaf6970bf243b6c8173077",
+          "public_pass": true,
+          "public_seconds": 0.704,
+          "independent_pass": true,
+          "evaluation_seconds": 0.561
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "ordered_target_means",
+      "mode": "retry",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "1e22e8b1e9f014c0951b65dbaf92f906e4364ef5f0eaf6970bf243b6c8173077",
+          "public_pass": true,
+          "public_seconds": 0.655,
+          "independent_pass": true,
+          "evaluation_seconds": 0.63
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "partner_identifiers",
+      "mode": "direct",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "c57c7f348ff4946d3d6188af68c3ec658aa9380f4274490891fc199b510d8f4f",
+          "public_pass": true,
+          "public_seconds": 0.575,
+          "independent_pass": true,
+          "evaluation_seconds": 0.565
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "partner_identifiers",
+      "mode": "diagnostic",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "014161a97760e663b8f516465d4010ee7e3af2056e89b708c0a80faf3436b12d",
+          "public_pass": true,
+          "public_seconds": 0.555,
+          "independent_pass": true,
+          "evaluation_seconds": 0.573
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "partner_identifiers",
+      "mode": "retry",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "4c6d9fd01ff72ff14dde858302ff7cd64b03d98fb1caadf72a59ad50ea68ed0f",
+          "public_pass": true,
+          "public_seconds": 0.57,
+          "independent_pass": true,
+          "evaluation_seconds": 0.582
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "patch_stream",
+      "mode": "direct",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "045ad9df232f72c6bdfa607208341ee20154619e5defd493a20e3badd584ac88",
+          "public_pass": true,
+          "public_seconds": 0.61,
+          "independent_pass": true,
+          "evaluation_seconds": 0.537
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "patch_stream",
+      "mode": "diagnostic",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "045ad9df232f72c6bdfa607208341ee20154619e5defd493a20e3badd584ac88",
+          "public_pass": true,
+          "public_seconds": 0.616,
+          "independent_pass": true,
+          "evaluation_seconds": 0.723
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "patch_stream",
+      "mode": "retry",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "045ad9df232f72c6bdfa607208341ee20154619e5defd493a20e3badd584ac88",
+          "public_pass": true,
+          "public_seconds": 2.06,
+          "independent_pass": true,
+          "evaluation_seconds": 0.776
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "retry_budget",
+      "mode": "direct",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "b60b8cd0aed6df1375ef1fd28d9a6abeb24940eec1cfd2910cbb2f7129d50c7a",
+          "public_pass": true,
+          "public_seconds": 1.845,
+          "independent_pass": true,
+          "evaluation_seconds": 0.902
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "retry_budget",
+      "mode": "diagnostic",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "b60b8cd0aed6df1375ef1fd28d9a6abeb24940eec1cfd2910cbb2f7129d50c7a",
+          "public_pass": true,
+          "public_seconds": 1.727,
+          "independent_pass": true,
+          "evaluation_seconds": 1.049
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "retry_budget",
+      "mode": "retry",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "b60b8cd0aed6df1375ef1fd28d9a6abeb24940eec1cfd2910cbb2f7129d50c7a",
+          "public_pass": true,
+          "public_seconds": 0.794,
+          "independent_pass": true,
+          "evaluation_seconds": 0.94
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "session_islands",
+      "mode": "direct",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "36ae4485282903312300fd826fb3067d35bbd4bfbaa51c92c3cd176fc8f22a1d",
+          "public_pass": true,
+          "public_seconds": 1.13,
+          "independent_pass": true,
+          "evaluation_seconds": 23.204
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "session_islands",
+      "mode": "diagnostic",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "36ae4485282903312300fd826fb3067d35bbd4bfbaa51c92c3cd176fc8f22a1d",
+          "public_pass": true,
+          "public_seconds": 1.13,
+          "independent_pass": true,
+          "evaluation_seconds": 22.883
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "session_islands",
+      "mode": "retry",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "36ae4485282903312300fd826fb3067d35bbd4bfbaa51c92c3cd176fc8f22a1d",
+          "public_pass": true,
+          "public_seconds": 2.576,
+          "independent_pass": true,
+          "evaluation_seconds": 22.815
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "training_imputer",
+      "mode": "direct",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "63beb73e0c4373622bea721778ae5a26987ca4a1731465785dd943c468d710c3",
+          "public_pass": true,
+          "public_seconds": 1.885,
+          "independent_pass": true,
+          "evaluation_seconds": 33.383
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "training_imputer",
+      "mode": "diagnostic",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "63beb73e0c4373622bea721778ae5a26987ca4a1731465785dd943c468d710c3",
+          "public_pass": true,
+          "public_seconds": 1.886,
+          "independent_pass": true,
+          "evaluation_seconds": 33.36
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    },
+    {
+      "task": "training_imputer",
+      "mode": "retry",
+      "attempts": [
+        {
+          "attempt": 1,
+          "sha256": "63beb73e0c4373622bea721778ae5a26987ca4a1731465785dd943c468d710c3",
+          "public_pass": true,
+          "public_seconds": 2.835,
+          "independent_pass": true,
+          "evaluation_seconds": 33.382
+        }
+      ],
+      "first_pass": true,
+      "eventual_pass": true
+    }
+  ]
+}
