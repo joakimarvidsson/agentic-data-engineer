@@ -19,3 +19,17 @@ Follow the [quickstart](../README.md) and run `uv run python measure.py`. The re
 ## Next evaluation
 
 Keep the twelve [reserved tasks](../src/ade/engine.py) outside development. Freeze the agent, generate proposals from public files under matched provider budgets, then evaluate submissions separately on the independent pack. Compare paired first and eventual pass rates with failures retained. No live or independent matched result is claimed in this preview.
+
+### Maintainer protocol for the reserved sample
+
+Use clean, pinned sibling checkouts of this repository and PipelineBench with its locked environment, the correct Docker image and a separately supplied private pack. A dry preflight checks the twelve task names, file hashes, Git versions, fixture coverage, CLI version and image ID. The matched runner imports PipelineBench from that environment. The ordinary demo requires none of the private files.
+
+```sh
+unset ADE_IMAGE
+export PYTHONPATH="$PWD/src"
+../pipelinebench/.venv/bin/python matched.py preflight --pack ../private-pack
+```
+
+The opt-in `propose` phase requires `--included-only-confirmed`. Use it only after confirming remaining capacity and that paid overages are disabled in the active Claude account. It sends the public examples to Claude Code. Authentication alone does not verify those conditions. Rotate the order of the three modes across tasks, allow one direct or diagnostic proposal and up to three proposals with failure feedback. Stop starting work at 585 seconds per arm, reserving 15 seconds of the ten-minute cap for teardown. A provider error aborts collection. Preserve partial traces and investigate before resuming. Do not change protocol versions between stages.
+
+Use the same invocation with `score` after collection. All 36 arms must be sealed before submission to PipelineBench. Each saved candidate gets a fresh offline evaluation with independent cases. Keep the raw `.ade/matched/` directory local. Report all 12 paired outcomes per mode, including timeouts. Compare first-attempt and eventual pass rates separately. Missing usage and costs remain unknown. No paid usage or live comparison is needed to reproduce the synthetic table above.
