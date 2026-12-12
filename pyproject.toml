@@ -1,6 +1,6 @@
 [project]
 name = "agentic-data-engineer"
-version = "0.1.0a1"
+version = "0.1.0a2"
 description = "Bounded repair proposals and isolated public checks for failing Python pipelines."
 requires-python = ">=3.12,<3.15"
 dependencies = []
@@ -22,3 +22,4 @@ select = ["E4","E7","E9","F","I","UP","B","SIM"]
 strict = true
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]

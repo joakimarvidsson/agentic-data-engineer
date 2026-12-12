@@ -5,11 +5,9 @@ import json
 import math
 import subprocess
 import time
+from importlib import import_module
 from pathlib import Path
 from typing import Any
-
-from pipelinebench.isolation import isolated, pack_digest
-from pipelinebench.tasks import load_task
 
 from ade.engine import IMAGE, MODES, RESERVED, diagnosis, digest, propose, snapshot, validate
 
@@ -34,6 +32,8 @@ def stage(root: Path, run: Path, mode: str) -> dict[str, Any]:
             raise TimeoutError("No time left")
         return min(seconds, 120)
 
+    if run.exists():
+        raise RuntimeError(f"Unsealed run at {run}. Follow recovery instructions before resuming.")
     run.mkdir(parents=True, exist_ok=False, mode=0o700)
     files = snapshot(root)
     rows: list[dict[str, Any]] = []
@@ -44,7 +44,7 @@ def stage(root: Path, run: Path, mode: str) -> dict[str, Any]:
     state: dict[str, Any] = dict(attempts=rows)
     try:
         for i in range(1, 4 if mode == "retry" else 2):
-            answer = propose("claude", files, evidence, i, remaining())
+            answer = propose("claude", files, evidence, i, remaining(), None)
             if not answer.strip() or len(answer.encode()) > 128000:
                 raise ValueError("Invalid proposal")
             submitted = run / str(i) / "starter"
@@ -53,6 +53,8 @@ def stage(root: Path, run: Path, mode: str) -> dict[str, Any]:
             row = dict(attempt=i, sha256=digest(answer), public_pass=False)
             rows.append(row)
             check = validate({**files, "starter/pipeline.py": answer}, remaining())
+            if time.monotonic() - start > 600:
+                raise TimeoutError("Overall limit exceeded")
             row.update(public_pass=check["passed"], public_code=check["code"])
             if check["passed"]:
                 break
@@ -64,7 +66,15 @@ def stage(root: Path, run: Path, mode: str) -> dict[str, Any]:
     return state
 
 
+def credited(row: dict[str, Any]) -> bool:
+    return bool(row["public_pass"] and row["independent_pass"])
+
+
 def main() -> None:
+    isolation = import_module("pipelinebench.isolation")
+    isolated, pack_digest = isolation.isolated, isolation.pack_digest
+    load_task = import_module("pipelinebench.tasks").load_task
+
     p = argparse.ArgumentParser()
     p.add_argument("phase", choices=["preflight", "propose", "score"])
     p.add_argument("--bench", type=Path, default=Path("../pipelinebench"))
@@ -129,8 +139,8 @@ def main() -> None:
             sub = root / rec["task"] / rec["mode"] / str(row["attempt"])
             result = isolated(task, sub, args.pack)
             row.update(independent_pass=result.passed, evaluation_seconds=result.duration_seconds)
-        rec["first_pass"] = bool(rec["attempts"] and rec["attempts"][0]["independent_pass"])
-        rec["eventual_pass"] = any(row["independent_pass"] for row in rec["attempts"])
+        rec["first_pass"] = bool(rec["attempts"] and credited(rec["attempts"][0]))
+        rec["eventual_pass"] = any(credited(row) for row in rec["attempts"])
     (root / "results.json").write_text(json.dumps(dict(protocol=metadata, trials=rows), indent=2))
 
 
