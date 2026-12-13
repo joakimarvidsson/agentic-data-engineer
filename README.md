@@ -4,7 +4,7 @@
 
 **Can a repair preserve the rows a filter accidentally dropped?** This Python CLI takes a public failure example, diagnoses a candidate cause and tests a replacement in a disposable container. It leaves a patch for a human reviewer. The original workspace stays unchanged.
 
-[Three-workflow comparison](reports/handoff.md) · [Matched offline demonstration](reports/comparison.md) · [18 trial records](reports/demo.json) · [Six synthetic examples](examples) · [PipelineBench](https://github.com/joakimarvidsson/pipelinebench)
+[Two-file results](https://joakimarvidsson.github.io/pipelinebench/incidents/) · [Earlier single-file study](reports/handoff.md) · [Matched offline demonstration](reports/comparison.md) · [18 trial records](reports/demo.json) · [Six synthetic examples](examples) · [PipelineBench](https://github.com/joakimarvidsson/pipelinebench)
 
 ## Try a repair
 

@@ -2,6 +2,12 @@
 
 The [exchange adapter](../incident_exchange.py) coordinates human or model proposals for twelve PipelineBench incidents. It sends no requests to model providers. It keeps the single-file v0.3 [handoff study](handoff.md) separate. Its results refer to a different set of tasks and cannot be pooled with that study.
 
+## First measured exchange
+
+Across 36 fresh sessions, 35 initial repairs passed every stage. A revision corrected the ordering of delayed labels after one visible failure. No additional feedback was given to the other authors. One recovery leaves the average effect of retries uncertain.
+
+[Results by incident](https://joakimarvidsson.github.io/pipelinebench/incidents/) · [Timing and limitations](https://github.com/joakimarvidsson/pipelinebench/blob/39f5958/docs/incident-pilot.md)
+
 ## Maintainer setup
 
 Use sibling checkouts of Agentic Data Engineer and [PipelineBench](https://github.com/joakimarvidsson/pipelinebench) with the multi-file incidents module and an independently supplied pack. Each pack file is named after one incident slug with a `.json` suffix. Supply a nonempty array of input/expected pairs following the corresponding public example format. Keep this folder outside both repositories. Use trusted, pinned versions and an isolated local Docker engine. Never place customer data or credentials in examples.
