@@ -61,6 +61,10 @@ The workspace contract consists of `problem.md`, `starter/pipeline.py`, `tests/`
 
 Choose `--mode direct` for one proposal, `--mode diagnostic` to include evidence or `--mode retry` to return failures to the provider. The latter permits up to three proposals. Each provider call and validation has a 60-second default timeout, adjustable to 1–120 seconds with `--timeout`. Deterministic rules consume no model calls.
 
+### Two-file incident exchange
+
+[Prepare and collect incident repairs](reports/incident-exchange.md) with frozen task manifests, public-only retries and independent scoring after every proposal is sealed. This maintainer workflow uses the separate PipelineBench incident evaluator. It requires no provider calls for preparation.
+
 ### Public PipelineBench integration
 
 With the [PipelineBench](https://github.com/joakimarvidsson/pipelinebench) repository beside this checkout and its `pipelinebench:0.3` image built, run:
